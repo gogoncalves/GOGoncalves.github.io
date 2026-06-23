@@ -1,910 +1,189 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Gustavo Goncalves</title>
-  <meta content="Site oficial de Gustavo Goncalves, contendo informações sobre seu currículo, perfil profissional e contato." name="description">
-  <meta content="Gustavo Goncalves, currículo, perfil profissional, contato, desenvolvedor, engenheiro de software, tecnologia" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/logo.png" rel="icon">
-  <link href="assets/img/logo.png" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gustavo Gonçalves — Software Engineer</title>
+<meta name="description" content="Gustavo Gonçalves — Software Engineer with 6+ years at Latin America's largest banks (Itaú, C6 Bank). Back-end, distributed systems and cross-platform mobile (Flutter, React Native, Kotlin Multiplatform).">
+<meta property="og:title" content="Gustavo Gonçalves — Software Engineer">
+<meta property="og:description" content="6+ years building back-end, full-stack and cross-platform mobile at Latin America's largest banks.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070809;--bg2:#0c0f15;--surface:#11151d;--line:rgba(255,255,255,.08);--tx:#e9ebf1;--mut:#9aa3b2;--mut2:#69727f;--acc:#6f86c9;--acc2:#5bb7a8;--grad:linear-gradient(120deg,#7e93cf,#5bb7a8);--maxw:1080px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.08;letter-spacing:-.02em}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--acc2);font-weight:600}
+section{padding:104px 0;position:relative}
+.sec-h{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut2);margin-bottom:34px;display:flex;align-items:center;gap:14px}
+.sec-h::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--grad)}
+.sec-h::after{content:"";height:1px;flex:1;background:var(--line)}
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:var(--grad);z-index:60}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.02;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px) saturate(1.4);background:rgba(7,8,9,.55);border-bottom:1px solid transparent;transition:.35s}
+nav.scrolled{border-color:var(--line);background:rgba(7,8,9,.82)}
+.nav-in{max-width:var(--maxw);margin:0 auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:'Space Grotesk';font-weight:700;font-size:1.05rem}.logo b{color:var(--acc2)}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a:not(.btn){font-size:.9rem;color:var(--mut);transition:.2s;position:relative}
+.nav-links a:not(.btn):hover{color:var(--tx)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:11px;font-weight:600;font-size:.88rem;transition:.25s;border:1px solid var(--line)}
+.btn-p{background:var(--grad);color:#06121a;border:none}
+.btn-p:hover{transform:translateY(-1px);box-shadow:0 8px 22px -12px rgba(126,147,207,.5)}
+.btn-g:hover{border-color:var(--acc);color:#fff;transform:translateY(-2px)}
+.lang{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.lang button{background:none;border:none;color:var(--mut2);font:inherit;font-size:.78rem;font-weight:600;padding:6px 9px;cursor:pointer;transition:.2s}
+.lang button.on{background:var(--grad);color:#06121a}
+.lang button:not(.on):hover{color:var(--tx)}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:90px;position:relative;overflow:hidden}
+.aurora{position:absolute;inset:0;z-index:0;pointer-events:none;filter:blur(80px);opacity:.22}
+.aurora i{position:absolute;border-radius:50%;mix-blend-mode:screen;animation:drift 18s ease-in-out infinite}
+.aurora i:nth-child(1){width:560px;height:560px;background:#2c4a8f;right:-160px;top:-180px}
+.aurora i:nth-child(2){width:380px;height:380px;background:#15706a;left:-140px;bottom:-160px;animation-delay:-7s}
+.aurora i:nth-child(3){display:none}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(20px,-18px) scale(1.06)}}
+.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:48px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.7rem,6.2vw,4.6rem);margin:18px 0}
+.hero .lead{font-size:1.18rem;color:var(--mut);max-width:40ch;margin-bottom:28px}.hero .lead b{color:var(--tx);font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:38px}
+.stats{display:flex;gap:38px;flex-wrap:wrap}
+.stat b{font-family:'Space Grotesk';font-size:1.8rem;display:block;color:#fff}.stat span{font-size:.82rem;color:var(--mut2)}
+.portrait{position:relative;justify-self:center}
+.portrait img{width:290px;height:350px;object-fit:cover;border-radius:20px;border:1px solid var(--line);display:block}
+.portrait::after{content:"";position:absolute;inset:-1.5px;border-radius:20px;padding:1.5px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.spot{position:relative;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--surface),var(--bg2));transition:transform .25s,border-color .25s}
+.spot::before{content:"";position:absolute;inset:0;border-radius:16px;opacity:0;transition:opacity .3s;background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),rgba(126,147,207,.10),transparent 45%);pointer-events:none}
+.spot:hover{transform:translateY(-3px);border-color:rgba(126,147,207,.32)}.spot:hover::before{opacity:1}
+.about-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:48px}
+.about p{font-size:1.05rem;color:#cfd4de;margin-bottom:16px}.about p b{color:#fff;font-weight:600}
+.facts{padding:22px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.facts div:last-child{border:none}.facts span{color:var(--mut2)}.facts b{font-weight:600;text-align:right}
+.xp{position:relative;border-left:1px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 42px 32px}
+.job::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px rgba(126,147,207,.08)}
+.job:last-child{padding-bottom:0}
+.job .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline}
+.job h3{font-size:1.16rem}.job .co{color:var(--acc2);font-weight:600}
+.job .when{font-size:.82rem;color:var(--mut2);white-space:nowrap}
+.job ul{list-style:none;margin-top:12px;display:grid;gap:8px}
+.job li{position:relative;padding-left:18px;color:#c4cad6;font-size:.95rem}
+.job li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;border-radius:50%;background:var(--mut2)}
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.proj{padding:26px}.proj .tag{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2)}
+.proj h3{font-size:1.16rem;margin:10px 0}.proj p{color:var(--mut);font-size:.94rem;margin-bottom:16px}
+.proj .metric{font-family:'Space Grotesk';font-size:1.5rem;color:#fff}.proj .metric span{font-size:.8rem;color:var(--mut2);font-family:Inter;display:block;font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip{font-size:.74rem;padding:5px 11px;border:1px solid var(--line);border-radius:99px;color:var(--mut);transition:.2s}
+.chip:hover{color:#fff;border-color:var(--acc);background:rgba(126,147,207,.07)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill{padding:22px}.skill h4{font-family:'Space Grotesk';font-size:.96rem;margin-bottom:14px;color:#fff;display:flex;align-items:center;gap:9px}
+.skill h4 i{width:7px;height:7px;border-radius:2px;background:var(--grad);display:inline-block}
+.skill.feat{border-color:rgba(126,147,207,.22)}
+.quotes{columns:3;column-gap:18px}
+.quote{break-inside:avoid;padding:20px;margin-bottom:18px}
+.quote blockquote{font-size:.9rem;color:#cfd4de;margin-bottom:14px}
+.quote figcaption{display:flex;align-items:center;gap:11px}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:'Space Grotesk';font-weight:600;font-size:.82rem;color:var(--acc2);background:rgba(126,147,207,.10);border:1px solid var(--line);flex:none}
+.quote strong{display:block;font-size:.86rem}.quote span{font-size:.74rem;color:var(--mut2)}
+.contact{text-align:center;padding:120px 0}
+.contact h2{font-size:clamp(2rem,5vw,3.3rem);margin:14px 0 18px}
+.contact p{color:var(--mut);max-width:46ch;margin:0 auto 30px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--mut2);font-size:.84rem}footer a{color:var(--mut)}
+.reveal{opacity:0;transform:translateY(20px);transition:.7s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(max-width:900px){.quotes{columns:2}}
+@media(max-width:820px){.nav-links a:not(.btn){display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.portrait{order:-1}.portrait img{width:230px;height:280px}.work-grid,.skills{grid-template-columns:1fr}.quotes{columns:1}section{padding:76px 0}}
+</style>
 </head>
-
 <body>
+<div id="prog"></div>
+<nav id="nav"><div class="nav-in">
+  <a class="logo" href="#top">Gustavo<b>.</b></a>
+  <div class="nav-links">
+    <a href="#about" data-nav="about"></a><a href="#experience" data-nav="experience"></a>
+    <a href="#work" data-nav="work"></a><a href="#skills" data-nav="skills"></a>
+    <div class="lang" id="lang"><button data-l="en">EN</button><button data-l="pt">PT</button><button data-l="es">ES</button></div>
+    <a class="btn btn-g" href="assets/cv-gustavo-goncalves-en.pdf" target="_blank" data-nav="resume"></a>
+  </div>
+</div></nav>
+<main id="app"></main>
 
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="container">
+<script>
+const DATA = {"en": {"ui": {"nav": {"about": "About", "experience": "Experience", "work": "Work", "skills": "Skills", "resume": "Resume"}, "hero": {"kicker": "Software Engineer · São Paulo, Brazil", "h1_a": "Building", "h1_b": "reliable systems", "h1_c": "for banking at scale.", "lead": "<b>6+ years</b> at Latin America's largest banks (Itaú & C6), shipping back-end, full-stack and cross-platform mobile for regulated, high-stakes domains.", "cta_cv": "Download CV"}, "stats": [{"label": "years in banking"}, {"label": "clients served (Itaú)"}, {"label": "integration time cut"}], "about": {"h": "About", "p1": "I'm a software engineer focused on <b>event-driven, high-throughput distributed systems</b> in regulated environments. At Itaú, Latin America's largest bank, I work on the platform behind every customer channel and hold two bank-wide roles beyond engineering: <b>API Owner</b>, approving new gateways and APIs across the bank, and <b>Customer Services representative on the Datadog Center of Excellence</b>, where I set the observability standards squads adopt.", "p2": "I work end to end, from back-end and full-stack to <b>cross-platform mobile</b> (Flutter, React Native and Kotlin Multiplatform). I care about systems that are reliable, observable and easy to evolve, and about turning engineering into measurable results for the business.", "facts": [["Now", "Software Engineer · Itaú"], ["Focus", "Back-end · Distributed"], ["Core stack", "C#/.NET · Java · Kafka"], ["Mobile", "Flutter · RN · KMP"], ["Cloud", "AWS · Azure"], ["Languages", "PT · EN · ES"]]}, "exp": {"h": "Experience", "jobs": [{"co": "Itaú Unibanco", "role": "Software Engineer, Customer Services", "when": "Apr 2025 – Present", "b": ["Led the area's first event-driven architecture on Kafka, cutting average integration time by ~70% and becoming the reference pattern other squads now build on.", "Opened the bank's knowledge base (25,000+ articles) company-wide in one month, unblocking 150+ AI use cases. Won Itaú's PRAD and Mérito awards for 2025.", "Built the Customer Identification and Positive Confirmation services in C#/.NET, holding p99 under 200 ms across every channel.", "API Owner with approval rights over new gateways and APIs; defined observability standards (SLI/SLO) adopted by 20+ squads as Datadog CoE representative."]}, {"co": "Itaú Unibanco", "role": "Software Engineer, Credit Recovery", "when": "May 2024 – Apr 2025", "b": ["Data-quality focal point for the Secured Products chapter, with direct impact on revenue recovery; built the CGI debt-settlement journey as five microservices.", "Migrated the Friendly Vehicle Surrender flow from legacy COBOL to AWS and built write-heavy Kafka-on-Cassandra pipelines behind the recovery rule engines."]}, {"co": "C6 Bank", "role": "Full-Stack Engineer, Global Account (Intl. Banking & FX)", "when": "Jan 2023 – May 2024", "b": ["Made FX remittance reliable with SAGA and compensating transactions over the Temenos core, auto-reversing mid-flow credit failures.", "Led the full rewrite of the wire-transfer service (400+ file monolith) via a staged, reversible cutover. Contributed to the award-winning Global Account debit card."]}, {"co": "RD Saúde", "role": "Software Engineer, Engineering & Operations", "when": "Dec 2020 – Mar 2022", "b": ["Built executive dashboards and SAP automations (MM, RE, QAS) across 2,500+ pharmacies in 26 states, handling 1,500+ purchase orders and invoices monthly."]}]}, "work": {"h": "Selected Work", "p": [{"tag": "Architecture", "title": "Event-Driven Platform", "desc": "First event-driven case in the Customer Service community, built on Kafka with schema discipline and idempotent consumers.", "sub": "average integration time"}, {"tag": "Data · AI enablement", "title": "Knowledge Base Integration", "desc": "Opened the bank's full corpus company-wide in a single month, unblocking AI initiatives that had no access to it.", "sub": "articles · 150+ AI use cases"}, {"tag": "Real-time · Identity", "title": "Customer Identification & KYC", "desc": "Real-time identification and verification across every channel, built in C#/.NET with async, parallel upstream lookups.", "sub": "p99 at peak"}, {"tag": "Payments · Reliability", "title": "C6 FX Remittance & Wire Transfer", "desc": "SAGA with compensating transactions over Temenos; full rewrite of a 400+ file wire-transfer monolith via a reversible cutover.", "sub": "stuck or double-credited funds"}]}, "skills": {"h": "Skills", "groups": ["Back-end", "Mobile (cross-platform)", "Front-end", "Data", "Cloud & SRE", "Architecture"]}, "rec": {"h": "Recommendations"}, "contact": {"kicker": "Get in touch", "h_a": "Let's build something", "h_b": "reliable", "p": "Open to senior software engineering roles in fintech and big tech. The fastest way to reach me:"}, "footer": "Built from scratch in São Paulo"}, "recs": [{"id": "caio", "role": "Dynamics 365 Developer · Itaú Unibanco", "text": "Gustavo was a great squad and coordination partner; we shared a lot of learning together. He's someone who always added value, easy to work with, full of good ideas while staying open to other points of view, on top of his outstanding technical and banking knowledge."}, {"id": "samuel", "role": "Microsoft Dynamics 365 Functional Consultant Jr · Itaú Unibanco", "text": "I worked with Gustavo for a few months on the same team, and it was a period in which I learned about many topics that seemed complex. With his technical command and his ease in sharing knowledge, I was able to build my own foundation of learning as well. I always noticed his drive to understand the full picture, his concern with solving the client's pain point, and his commitment to delivering what was planned. I admire him as an excellent professional!"}, {"id": "marcos", "role": "Java Software Engineer", "text": "Gustavo is an exceptional Java developer I had the opportunity to work with. He demonstrated deep technical knowledge, solid programming skills, and a great ability to solve complex problems efficiently; he is dedicated, proactive, and always eager to learn new technologies."}, {"id": "henrique", "role": "Software Engineer · Itaú Unibanco", "text": "Working with Gustavo is inspiring. In a short time, he showed impressive growth as a software engineer, always learning fast, adapting to challenges, and delivering with quality. Beyond his sharp technical side, he stands out for always being willing to help those around him, which made him a true reference within the team."}, {"id": "eduardo", "role": "Java & Kotlin Backend Developer", "text": "I worked with Gustavo during my time at C6 Bank: a highly dedicated and proactive professional, fully engaged with the team's deliverables, always combining a very deep technical view with curiosity about the business. Guga comes fully recommended."}, {"id": "rafaelv", "role": ".NET Core · Angular · Full-stack Engineer", "text": "Working with Gu is so easy! Highly proactive, off-the-charts knowledge, always delivers the expected results. A true reference across the tech teams!"}, {"id": "kaio", "role": "Software Engineer | AI Engineer · Python, Java & Kotlin · AWS", "text": "At the time we worked for C6 Bank, working with Gustavo was a really good experience. He builds a whole library of knowledge and helps everyone in the team, always open to listen and teach what he knows about the code base, business rules, etc."}, {"id": "walter", "role": "iOS Developer · C6 Bank", "text": "I had the opportunity to work with Guga on challenging projects, where he always showed incredible proactivity and ability to learn. His care for product quality and his ability to interact with the whole team are also remarkable."}, {"id": "fernanda", "role": "Product Manager · Product Owner", "text": "Guga is someone with a restless, questioning, proactive, and very persistent spirit! These traits, combined with his skills and knowledge, make him an exemplary professional. It's a real pleasure to see how he takes ownership, goes after things, and, above all, shares with the team."}, {"id": "vinicius", "role": "Tech Engineer Specialist · C6 Bank", "text": "I've been working with Gustavo for a few months and I'm very impressed by his professional skills at such a young age. He is very dedicated and a very trustable partner to work with!"}, {"id": "jose", "role": "Product Designer · UX/UI Mobile · ex-Android Dev", "text": "Guga is a wonderful professional, proactive and very responsible! I worked with him on the Global Account team at C6 Bank and, in a short time, I realized how hardworking, dedicated, and communicative he is. I'm fully confident he'll do a perfect job at any company."}, {"id": "kaique", "role": "Java Software Engineer · DDD · Spring Boot · AWS", "text": "A very dedicated, proactive professional who always brings up relevant questions and topics."}, {"id": "camilla", "role": "Quality Assurance Manager · C6 Bank", "text": "A highly dedicated professional who knows the subject very well, overcoming any challenge and bringing innovation."}, {"id": "nathalia", "role": "IT Project Analyst @ Grupo Fleury · SAP", "text": "Gustavo has exceptional experience in both technical and business aspects of IT. His in-depth knowledge, proactive problem solving and ability to seamlessly integrate IT best practices with business needs is truly impressive. His strong communication skills, strategic mindset and unwavering commitment to excellence make him an invaluable asset. I wholeheartedly endorse Gustavo for any future opportunities."}, {"id": "weider", "role": "Creating the future", "text": "Gustavo is one of those shining talents that naturally stands out from the multitude. Like eagles, he has both the long-term vision and the always-alert instinct to grasp the opportunity and fly high with two wings: tech know-how and business acumen. Oh yes, Gus will fly higher."}, {"id": "daniela", "role": "Sustainability Analyst · ESG", "text": "I remember how much working with Gustavo added! The tasks were always carried out in an analytical, fast, and clarifying way. For me, the biggest differentiator was his teamwork: always willing to help, in a polite and ethical manner, making the environment lighter. Going forward, I see him as a very good leader."}, {"id": "rafaeld", "role": "Engineering & Maintenance Manager · RD Saúde", "text": "Gustavo is determined and helpful, always looking for the best option for the client. In a short time at RD, he grasped the purpose of delighting the customer and is always seeking process improvement. An excellent professional, whom I'm glad to have on my team."}, {"id": "kamila", "role": "Engineering & Maintenance Manager · RD Saúde", "text": "Gustavo: a dedicated professional always open to new learning."}, {"id": "isabela", "role": "Civil Engineer", "text": "Gustavo is dedicated and a good colleague to work with. He stands out for his ability to support the team whenever needed, maintaining good relationships with colleagues and treating our internal clients with empathy and promptness."}, {"id": "lucas", "role": "Senior Sustainability Analyst · ESG", "text": "I had the pleasure of working with Gustavo, an exceptional professional. He is collaborative, communicative, and always willing to help, creating a productive and pleasant environment. He has sharp analytical skills and attention to detail, ensuring high-quality deliverables and meeting deadlines with commitment. I strongly recommend him."}]}, "pt": {"ui": {"nav": {"about": "Sobre", "experience": "Experiência", "work": "Projetos", "skills": "Habilidades", "resume": "Currículo"}, "hero": {"kicker": "Software Engineer · São Paulo, Brasil", "h1_a": "Construindo", "h1_b": "sistemas confiáveis", "h1_c": "para o setor bancário em escala.", "lead": "<b>Mais de 6 anos</b> nos maiores bancos da América Latina (Itaú e C6), entregando back-end, full-stack e mobile multiplataforma para domínios regulados e de alta criticidade.", "cta_cv": "Baixar CV"}, "stats": [{"label": "anos no setor bancário"}, {"label": "clientes atendidos (Itaú)"}, {"label": "redução no tempo de integração"}], "about": {"h": "Sobre", "p1": "Sou um engenheiro de software focado em <b>sistemas distribuídos orientados a eventos e de alto throughput</b> em ambientes regulados. No Itaú, o maior banco da América Latina, atuo na plataforma por trás de todos os canais de atendimento ao cliente e ocupo dois papéis corporativos além da engenharia: <b>API Owner</b>, aprovando novos gateways e APIs em todo o banco, e <b>representante de Customer Services no Center of Excellence de Datadog</b>, onde defino os padrões de observabilidade que as squads adotam.", "p2": "Atuo de ponta a ponta, do back-end e full-stack ao <b>mobile multiplataforma</b> (Flutter, React Native e Kotlin Multiplatform). Me importo com sistemas que sejam confiáveis, observáveis e fáceis de evoluir, e com transformar engenharia em resultados mensuráveis para o negócio.", "facts": [["Atualmente", "Software Engineer · Itaú"], ["Foco", "Back-end · Distribuído"], ["Stack principal", "C#/.NET · Java · Kafka"], ["Mobile", "Flutter · RN · KMP"], ["Cloud", "AWS · Azure"], ["Idiomas", "PT · EN · ES"]]}, "exp": {"h": "Experiência", "jobs": [{"co": "Itaú Unibanco", "role": "Software Engineer, Customer Services", "when": "Abr 2025 – Presente", "b": ["Liderei a primeira arquitetura orientada a eventos da área em Kafka, reduzindo o tempo médio de integração em ~70% e tornando-se o padrão de referência sobre o qual outras squads agora constroem.", "Abri a base de conhecimento do banco (mais de 25.000 artigos) para toda a empresa em um mês, desbloqueando mais de 150 casos de uso de IA. Ganhei os prêmios PRAD e Mérito do Itaú em 2025.", "Construí os serviços de Customer Identification e Positive Confirmation em C#/.NET, mantendo o p99 abaixo de 200 ms em todos os canais.", "API Owner com poder de aprovação sobre novos gateways e APIs; defini os padrões de observabilidade (SLI/SLO) adotados por mais de 20 squads como representante do Datadog CoE."]}, {"co": "Itaú Unibanco", "role": "Software Engineer, Credit Recovery", "when": "Mai 2024 – Abr 2025", "b": ["Ponto focal de qualidade de dados do chapter de Produtos com Garantia, com impacto direto na recuperação de receita; construí a jornada de quitação de dívidas do CGI como cinco microsserviços.", "Migrei o fluxo de Entrega Amigável de Veículos do legado COBOL para a AWS e construí pipelines write-heavy de Kafka sobre Cassandra por trás dos motores de regras de recuperação."]}, {"co": "C6 Bank", "role": "Full-Stack Engineer, Global Account (Intl. Banking & FX)", "when": "Jan 2023 – Mai 2024", "b": ["Tornei as remessas de câmbio confiáveis com SAGA e transações compensatórias sobre o core Temenos, revertendo automaticamente falhas de crédito no meio do fluxo.", "Liderei a reescrita completa do serviço de transferências internacionais (monolito com mais de 400 arquivos) por meio de um cutover faseado e reversível. Contribuí para o premiado cartão de débito da Global Account."]}, {"co": "RD Saúde", "role": "Software Engineer, Engineering & Operations", "when": "Dez 2020 – Mar 2022", "b": ["Construí dashboards executivos e automações SAP (MM, RE, QAS) em mais de 2.500 farmácias em 26 estados, processando mais de 1.500 pedidos de compra e notas fiscais por mês."]}]}, "work": {"h": "Projetos Selecionados", "p": [{"tag": "Arquitetura", "title": "Plataforma Orientada a Eventos", "desc": "Primeiro caso orientado a eventos na comunidade de Customer Service, construído sobre Kafka com disciplina de schema e consumidores idempotentes.", "sub": "tempo médio de integração"}, {"tag": "Dados · Habilitação de IA", "title": "Integração da Knowledge Base", "desc": "Abri todo o corpus do banco para a empresa inteira em um único mês, desbloqueando iniciativas de IA que não tinham acesso a ele.", "sub": "artigos · 150+ casos de uso de IA"}, {"tag": "Tempo real · Identidade", "title": "Customer Identification & KYC", "desc": "Identificação e verificação em tempo real em todos os canais, construídas em C#/.NET com consultas upstream assíncronas e paralelas.", "sub": "p99 em pico"}, {"tag": "Pagamentos · Confiabilidade", "title": "Remessa de Câmbio e Transferências Internacionais no C6", "desc": "SAGA com transações compensatórias sobre o Temenos; reescrita completa de um monolito de transferências internacionais com mais de 400 arquivos por meio de um cutover reversível.", "sub": "fundos travados ou creditados em duplicidade"}]}, "skills": {"h": "Habilidades", "groups": ["Back-end", "Mobile (multiplataforma)", "Front-end", "Dados", "Cloud & SRE", "Arquitetura"]}, "rec": {"h": "Recomendações"}, "contact": {"kicker": "Entre em contato", "h_a": "Vamos construir algo", "h_b": "confiável", "p": "Aberto a posições sênior de engenharia de software em fintech e big tech. A forma mais rápida de me encontrar:"}, "footer": "Construído do zero em São Paulo"}, "recs": [{"id": "caio", "role": "Dynamics 365 Developer · Itaú Unibanco", "text": "Gustavo foi um grande parceiro de squad e coordenação, dividimos muito aprendizado juntos, um cara que sempre agregou, tranquilo de lidar, com boas ideias e ao mesmo tempo aberto a outros pontos de vista, além de seu destacado conhecimento técnico e bancário."}, {"id": "samuel", "role": "Microsoft Dynamics 365 Functional Consultant Jr · Itaú Unibanco", "text": "Trabalhei com o Gustavo por alguns meses no mesmo time, e foi um período em que aprendi sobre muitos assuntos que pareciam complexos. Com seu domínio técnico e facilidade em compartilhar conhecimento, pude construir também a minha base de aprendizado. Sempre observei sua busca por entender o cenário completo, sua preocupação em resolver a dor do cliente e seu compromisso em entregar o planejado. Admiro-o como um excelente profissional!"}, {"id": "marcos", "role": "Java Software Engineer", "text": "Gustavo é um desenvolvedor Java excepcional com quem tive a oportunidade de trabalhar. Demonstrou profundo conhecimento técnico, habilidades sólidas de programação e grande capacidade de resolver problemas complexos de forma eficiente; é dedicado, proativo e sempre busca aprender novas tecnologias."}, {"id": "henrique", "role": "Software Engineer · Itaú Unibanco", "text": "Trabalhar com o Gustavo é inspirador. Em pouco tempo, mostrou um crescimento impressionante como engenheiro de software, sempre aprendendo rápido, se adaptando aos desafios e entregando com qualidade. Além da parte técnica afiada, se destaca por estar sempre disposto a ajudar quem está do lado, o que fez dele uma verdadeira referência dentro da equipe."}, {"id": "eduardo", "role": "Java & Kotlin Backend Developer", "text": "Atuei com o Gustavo durante meu período no C6 Bank: profissional super dedicado e proativo, totalmente envolvido com as entregas do time, sempre com uma visão técnica muito aprofundada unida à curiosidade sobre o negócio. Totalmente recomendado o Guga."}, {"id": "rafaelv", "role": ".NET Core · Angular · Full-stack Engineer", "text": "Muito fácil trabalhar com o Gu! Muito proativo, conhecimento fora da curva, entrega sempre os resultados esperados. Super referência nos times de tecnologia!"}, {"id": "kaio", "role": "Software Engineer | AI Engineer · Python, Java & Kotlin · AWS", "text": "Na época em que trabalhamos no C6 Bank, trabalhar com o Gustavo foi uma experiência muito boa. Ele constrói toda uma biblioteca de conhecimento e ajuda todo mundo no time, sempre aberto a ouvir e ensinar o que sabe sobre a base de código, regras de negócio etc."}, {"id": "walter", "role": "iOS Developer · C6 Bank", "text": "Tive a oportunidade de trabalhar com o Guga em projetos desafiadores, onde sempre apresentou uma incrível proatividade e capacidade de aprender. Sua preocupação com a qualidade do produto e sua capacidade de interação com toda a equipe também são notáveis."}, {"id": "fernanda", "role": "Product Manager · Product Owner", "text": "Guga é uma pessoa com espírito inquieto, questionador, proativo e muito persistente! Essas características, aliadas às suas competências e conhecimento, fazem dele um profissional exemplar. É gostoso demais ver como ele se responsabiliza, corre atrás e, acima de tudo, compartilha com o time."}, {"id": "vinicius", "role": "Tech Engineer Specialist · C6 Bank", "text": "Trabalho com o Gustavo há alguns meses e estou muito impressionado com suas habilidades profissionais para alguém tão jovem. Ele é muito dedicado e um parceiro de trabalho extremamente confiável!"}, {"id": "jose", "role": "Product Designer · UX/UI Mobile · ex-Android Dev", "text": "O Guga é um profissional maravilhoso, proativo e muito responsável! Trabalhei com ele no time de Conta Global no C6 Bank e, em pouco tempo de atuação, percebi o quanto é esforçado, dedicado e comunicativo. Tenho plena certeza de que fará um trabalho perfeito em qualquer empresa."}, {"id": "kaique", "role": "Java Software Engineer · DDD · Spring Boot · AWS", "text": "Profissional muito dedicado, proativo e sempre trazendo dúvidas e assuntos relevantes."}, {"id": "camilla", "role": "Quality Assurance Manager · C6 Bank", "text": "Profissional super dedicado e que entende muito do assunto, superando qualquer desafio e trazendo inovação."}, {"id": "nathalia", "role": "IT Project Analyst @ Grupo Fleury · SAP", "text": "Gustavo tem uma experiência excepcional tanto nos aspectos técnicos quanto de negócio da área de TI. Seu conhecimento aprofundado, sua resolução proativa de problemas e sua capacidade de integrar perfeitamente as melhores práticas de TI às necessidades do negócio são realmente impressionantes. Suas fortes habilidades de comunicação, sua mentalidade estratégica e seu compromisso inabalável com a excelência fazem dele um ativo inestimável. Recomendo o Gustavo de todo o coração para quaisquer oportunidades futuras."}, {"id": "weider", "role": "Creating the future", "text": "Gustavo é um daqueles talentos brilhantes que naturalmente se destacam em meio à multidão. Como as águias, ele tem tanto a visão de longo prazo quanto o instinto sempre alerta para agarrar a oportunidade e voar alto com duas asas: know-how técnico e visão de negócio. Ah sim, o Gus vai voar mais alto."}, {"id": "daniela", "role": "Sustainability Analyst · ESG", "text": "Lembro como agregou trabalhar com o Gustavo! O desenvolvimento das tarefas sempre era feito de forma analítica, rápida e esclarecedora. Para mim, o maior diferencial era o trabalho em equipe: sempre disposto a ajudar, de forma educada e ética, deixando o ambiente mais leve. Futuramente, o vejo como um líder muito bom."}, {"id": "rafaeld", "role": "Engineering & Maintenance Manager · RD Saúde", "text": "O Gustavo é determinado e prestativo, busca sempre a melhor opção para o cliente. Em pouco tempo de RD entendeu o propósito de encantar o cliente e sempre busca a melhoria dos processos. Um excelente profissional, com o qual tenho o prazer de ter na minha equipe."}, {"id": "kamila", "role": "Engineering & Maintenance Manager · RD Saúde", "text": "Gustavo: profissional dedicado e sempre aberto a novos aprendizados."}, {"id": "isabela", "role": "Civil Engineer", "text": "O Gustavo é dedicado e um bom colega de trabalho. Destaca-se pela capacidade de apoiar a equipe sempre que necessário, mantendo o bom convívio com os colegas e tratando nossos clientes internos com empatia e celeridade."}, {"id": "lucas", "role": "Senior Sustainability Analyst · ESG", "text": "Tive o prazer de trabalhar com o Gustavo, um profissional excepcional. É colaborativo, comunicativo e sempre disposto a ajudar, criando um ambiente produtivo e agradável. Possui capacidade analítica apurada e atenção aos detalhes, garantindo entregas de alta qualidade e cumprindo prazos com compromisso. Recomendo-o fortemente."}]}, "es": {"ui": {"nav": {"about": "Acerca de", "experience": "Experiencia", "work": "Trabajos", "skills": "Habilidades", "resume": "CV"}, "hero": {"kicker": "Software Engineer · São Paulo, Brasil", "h1_a": "Construyendo", "h1_b": "sistemas confiables", "h1_c": "para la banca a gran escala.", "lead": "<b>Más de 6 años</b> en los bancos más grandes de América Latina (Itaú y C6), entregando back-end, full-stack y mobile multiplataforma para dominios regulados y de alto riesgo.", "cta_cv": "Descargar CV"}, "stats": [{"label": "años en banca"}, {"label": "clientes atendidos (Itaú)"}, {"label": "reducción del tiempo de integración"}], "about": {"h": "Acerca de", "p1": "Soy un ingeniero de software enfocado en <b>sistemas distribuidos orientados a eventos y de alto rendimiento</b> en entornos regulados. En Itaú, el banco más grande de América Latina, trabajo en la plataforma que está detrás de cada canal del cliente y desempeño dos roles a nivel de todo el banco más allá de la ingeniería: <b>API Owner</b>, aprobando nuevos gateways y APIs en todo el banco, y <b>representante de Customer Services en el Datadog Center of Excellence</b>, donde defino los estándares de observabilidad que adoptan los squads.", "p2": "Trabajo de punta a punta, desde back-end y full-stack hasta <b>mobile multiplataforma</b> (Flutter, React Native y Kotlin Multiplatform). Me importan los sistemas confiables, observables y fáciles de evolucionar, y convertir la ingeniería en resultados medibles para el negocio.", "facts": [["Ahora", "Software Engineer · Itaú"], ["Enfoque", "Back-end · Distribuido"], ["Stack principal", "C#/.NET · Java · Kafka"], ["Mobile", "Flutter · RN · KMP"], ["Cloud", "AWS · Azure"], ["Idiomas", "PT · EN · ES"]]}, "exp": {"h": "Experiencia", "jobs": [{"co": "Itaú Unibanco", "role": "Software Engineer, Customer Services", "when": "Abr 2025 – Presente", "b": ["Lideré la primera arquitectura orientada a eventos del área sobre Kafka, reduciendo el tiempo promedio de integración en ~70% y convirtiéndose en el patrón de referencia sobre el que ahora construyen otros squads.", "Abrí la base de conocimiento del banco (más de 25.000 artículos) a toda la empresa en un mes, desbloqueando más de 150 casos de uso de IA. Gané los premios PRAD y Mérito de Itaú de 2025.", "Construí los servicios de Customer Identification y Positive Confirmation en C#/.NET, manteniendo el p99 por debajo de 200 ms en todos los canales.", "API Owner con derechos de aprobación sobre nuevos gateways y APIs; definí estándares de observabilidad (SLI/SLO) adoptados por más de 20 squads como representante del Datadog CoE."]}, {"co": "Itaú Unibanco", "role": "Software Engineer, Credit Recovery", "when": "May 2024 – Abr 2025", "b": ["Punto focal de calidad de datos para el chapter de Secured Products, con impacto directo en la recuperación de ingresos; construí la jornada de liquidación de deudas del CGI como cinco microservicios.", "Migré el flujo de Friendly Vehicle Surrender desde COBOL legado a AWS y construí pipelines de alta escritura con Kafka sobre Cassandra detrás de los motores de reglas de recuperación."]}, {"co": "C6 Bank", "role": "Full-Stack Engineer, Global Account (Intl. Banking & FX)", "when": "Ene 2023 – May 2024", "b": ["Hice confiable la remesa de FX con SAGA y transacciones compensatorias sobre el core Temenos, revirtiendo automáticamente las fallas de crédito a mitad del flujo.", "Lideré la reescritura completa del servicio de transferencias wire (monolito de más de 400 archivos) mediante un cutover por etapas y reversible. Contribuí a la premiada tarjeta de débito de Global Account."]}, {"co": "RD Saúde", "role": "Software Engineer, Engineering & Operations", "when": "Dic 2020 – Mar 2022", "b": ["Construí dashboards ejecutivos y automatizaciones SAP (MM, RE, QAS) en más de 2.500 farmacias en 26 estados, procesando más de 1.500 órdenes de compra y facturas al mes."]}]}, "work": {"h": "Trabajos seleccionados", "p": [{"tag": "Arquitectura", "title": "Plataforma orientada a eventos", "desc": "Primer caso orientado a eventos en la comunidad de Customer Service, construido sobre Kafka con disciplina de esquemas y consumidores idempotentes.", "sub": "tiempo promedio de integración"}, {"tag": "Datos · habilitación de IA", "title": "Integración de la Knowledge Base", "desc": "Abrí el corpus completo del banco a toda la empresa en un solo mes, desbloqueando iniciativas de IA que no tenían acceso a él.", "sub": "artículos · más de 150 casos de uso de IA"}, {"tag": "Tiempo real · Identidad", "title": "Customer Identification y KYC", "desc": "Identificación y verificación en tiempo real en todos los canales, construida en C#/.NET con consultas upstream asíncronas y en paralelo.", "sub": "p99 en pico"}, {"tag": "Pagos · Confiabilidad", "title": "Remesa de FX y transferencia wire de C6", "desc": "SAGA con transacciones compensatorias sobre Temenos; reescritura completa de un monolito de transferencias wire de más de 400 archivos mediante un cutover reversible.", "sub": "fondos atascados o acreditados por duplicado"}]}, "skills": {"h": "Habilidades", "groups": ["Back-end", "Mobile (multiplataforma)", "Front-end", "Datos", "Cloud y SRE", "Arquitectura"]}, "rec": {"h": "Recomendaciones"}, "contact": {"kicker": "Ponte en contacto", "h_a": "Construyamos algo", "h_b": "confiable", "p": "Abierto a roles senior de ingeniería de software en fintech y big tech. La forma más rápida de contactarme:"}, "footer": "Construido desde cero en São Paulo"}, "recs": [{"id": "caio", "role": "Dynamics 365 Developer · Itaú Unibanco", "text": "Gustavo fue un gran compañero de squad y de coordinación; compartimos mucho aprendizaje juntos. Es alguien que siempre aportó, tranquilo de tratar, con buenas ideas y al mismo tiempo abierto a otros puntos de vista, además de su destacado conocimiento técnico y bancario."}, {"id": "samuel", "role": "Microsoft Dynamics 365 Functional Consultant Jr · Itaú Unibanco", "text": "Trabajé con Gustavo durante algunos meses en el mismo equipo, y fue un período en el que aprendí sobre muchos temas que parecían complejos. Con su dominio técnico y su facilidad para compartir conocimiento, pude construir también mi propia base de aprendizaje. Siempre observé su búsqueda por entender el escenario completo, su preocupación por resolver el dolor del cliente y su compromiso de entregar lo planeado. ¡Lo admiro como un excelente profesional!"}, {"id": "marcos", "role": "Java Software Engineer", "text": "Gustavo es un desarrollador Java excepcional con quien tuve la oportunidad de trabajar. Demostró profundo conocimiento técnico, sólidas habilidades de programación y una gran capacidad para resolver problemas complejos de forma eficiente; es dedicado, proactivo y siempre busca aprender nuevas tecnologías."}, {"id": "henrique", "role": "Software Engineer · Itaú Unibanco", "text": "Trabajar con Gustavo es inspirador. En poco tiempo, mostró un crecimiento impresionante como ingeniero de software, siempre aprendiendo rápido, adaptándose a los desafíos y entregando con calidad. Además de su afilada parte técnica, se destaca por estar siempre dispuesto a ayudar a quien está a su lado, lo que lo convirtió en una verdadera referencia dentro del equipo."}, {"id": "eduardo", "role": "Java & Kotlin Backend Developer", "text": "Trabajé con Gustavo durante mi período en C6 Bank: un profesional súper dedicado y proactivo, totalmente involucrado con las entregas del equipo, siempre con una visión técnica muy profunda unida a la curiosidad por el negocio. Totalmente recomendado el Guga."}, {"id": "rafaelv", "role": ".NET Core · Angular · Full-stack Engineer", "text": "¡Muy fácil trabajar con Gu! Muy proactivo, conocimiento fuera de la curva, siempre entrega los resultados esperados. ¡Toda una referencia en los equipos de tecnología!"}, {"id": "kaio", "role": "Software Engineer | AI Engineer · Python, Java & Kotlin · AWS", "text": "En la época en que trabajamos para C6 Bank, trabajar con Gustavo fue una experiencia muy buena. Construye toda una biblioteca de conocimiento y ayuda a todos en el equipo, siempre abierto a escuchar y a enseñar lo que sabe sobre el código base, las reglas de negocio, etc."}, {"id": "walter", "role": "iOS Developer · C6 Bank", "text": "Tuve la oportunidad de trabajar con Guga en proyectos desafiantes, donde siempre mostró una increíble proactividad y capacidad de aprendizaje. Su preocupación por la calidad del producto y su capacidad de interacción con todo el equipo también son notables."}, {"id": "fernanda", "role": "Product Manager · Product Owner", "text": "¡Guga es una persona con espíritu inquieto, cuestionador, proactivo y muy persistente! Esas características, sumadas a sus competencias y conocimiento, hacen de él un profesional ejemplar. Da mucho gusto ver cómo se responsabiliza, se esfuerza y, sobre todo, comparte con el equipo."}, {"id": "vinicius", "role": "Tech Engineer Specialist · C6 Bank", "text": "He trabajado con Gustavo durante algunos meses y estoy muy impresionado por sus habilidades profesionales a una edad tan joven. ¡Es muy dedicado y un compañero de trabajo muy confiable!"}, {"id": "jose", "role": "Product Designer · UX/UI Mobile · ex-Android Dev", "text": "¡Guga es un profesional maravilloso, proactivo y muy responsable! Trabajé con él en el equipo de Conta Global en C6 Bank y, en poco tiempo de actuación, percibí lo esforzado, dedicado y comunicativo que es. Tengo plena certeza de que hará un trabajo perfecto en cualquier empresa."}, {"id": "kaique", "role": "Java Software Engineer · DDD · Spring Boot · AWS", "text": "Un profesional muy dedicado, proactivo y que siempre trae dudas y temas relevantes."}, {"id": "camilla", "role": "Quality Assurance Manager · C6 Bank", "text": "Un profesional súper dedicado y que entiende mucho del tema, superando cualquier desafío y aportando innovación."}, {"id": "nathalia", "role": "IT Project Analyst @ Grupo Fleury · SAP", "text": "Gustavo tiene una experiencia excepcional tanto en los aspectos técnicos como de negocio de TI. Su conocimiento profundo, su resolución proactiva de problemas y su capacidad de integrar sin fricciones las mejores prácticas de TI con las necesidades del negocio son realmente impresionantes. Sus sólidas habilidades de comunicación, su mentalidad estratégica y su inquebrantable compromiso con la excelencia lo hacen un activo invaluable. Recomiendo de todo corazón a Gustavo para cualquier oportunidad futura."}, {"id": "weider", "role": "Creating the future", "text": "Gustavo es uno de esos talentos brillantes que naturalmente se destacan entre la multitud. Como las águilas, tiene a la vez la visión de largo plazo y el instinto siempre alerta para aprovechar la oportunidad y volar alto con dos alas: el know-how técnico y la visión de negocio. Ah, sí, Gus volará más alto."}, {"id": "daniela", "role": "Sustainability Analyst · ESG", "text": "¡Recuerdo lo mucho que aportó trabajar con Gustavo! El desarrollo de las tareas siempre se hacía de forma analítica, rápida y esclarecedora. Para mí, el mayor diferencial era el trabajo en equipo: siempre dispuesto a ayudar, de forma educada y ética, dejando el ambiente más liviano. A futuro, lo veo como un muy buen líder."}, {"id": "rafaeld", "role": "Engineering & Maintenance Manager · RD Saúde", "text": "Gustavo es determinado y servicial, siempre busca la mejor opción para el cliente. En poco tiempo en RD entendió el propósito de encantar al cliente y siempre busca la mejora de los procesos. Un excelente profesional, al que tengo el placer de tener en mi equipo."}, {"id": "kamila", "role": "Engineering & Maintenance Manager · RD Saúde", "text": "Gustavo: un profesional dedicado y siempre abierto a nuevos aprendizajes."}, {"id": "isabela", "role": "Civil Engineer", "text": "Gustavo es dedicado y un buen compañero de trabajo. Se destaca por su capacidad de apoyar al equipo siempre que es necesario, manteniendo una buena convivencia con los colegas y tratando a nuestros clientes internos con empatía y rapidez."}, {"id": "lucas", "role": "Senior Sustainability Analyst · ESG", "text": "Tuve el placer de trabajar con Gustavo, un profesional excepcional. Es colaborativo, comunicativo y siempre dispuesto a ayudar, creando un ambiente productivo y agradable. Posee una capacidad analítica aguda y atención al detalle, garantizando entregas de alta calidad y cumpliendo los plazos con compromiso. Lo recomiendo encarecidamente."}]}, "names": {"caio": "Caio Pereira", "samuel": "Samuel Marciliano", "marcos": "Marcos Pinheiro da Rocha", "henrique": "Henrique Santos", "eduardo": "Eduardo Gonçalves de Matos", "rafaelv": "Rafael Vallin Ramaglia", "kaio": "Kaio Eduardo", "walter": "Walter Fernandes de Carvalho", "fernanda": "Fernanda Minas Tomaz", "vinicius": "Vinicius Lira", "jose": "José Guilherme Miglioranza", "kaique": "Kaique Gomes", "camilla": "Camilla Tavares Bidarra", "nathalia": "Nathalia Obi", "weider": "Weider D’Angelo", "daniela": "Daniela Manetta Vasconcelos", "rafaeld": "Rafael Domingos", "kamila": "Kamila Rubia de Faria", "isabela": "Isabela Cavalcanti Oliveira", "lucas": "Lucas Nori Martins"}};
+const CV={en:'assets/cv-gustavo-goncalves-en.pdf',pt:'assets/cv-gustavo-goncalves-pt.pdf',es:'assets/cv-gustavo-goncalves-pt.pdf'};
+const STAT=[{n:6,p:'',s:'+'},{n:70,p:'~',s:'M'},{n:70,p:'−',s:'%'}];
+const PMET=['−70%','25k+','<200 ms','0'];
+const PCHIP=[['Kafka','C#/.NET','AWS'],['DynamoDB','Lambda','S3','Kafka'],['C#/.NET','ECS','Valkey'],['Java','Kotlin','SAGA','Temenos']];
+const SCHIP=[['Java','C#/.NET','Python','Go','Kotlin','Spring Boot','Apache Kafka','Microservices','Event-Driven','SAGA','REST / GraphQL','DDD','TDD'],['Flutter','React Native','Kotlin Multiplatform','Dart','Swift','Android'],['TypeScript','React','Angular','Node.js','Micro-frontends'],['PostgreSQL','Aurora','Cassandra','DynamoDB','MongoDB','Redis / Valkey'],['AWS','Azure','GCP','Terraform','Docker','Kubernetes','CI/CD','Datadog','Grafana','Prometheus','SLI/SLO'],['DDD','Hexagonal','SAGA','SOLID','API Governance','Observability']];
+const SFEAT=1;
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const rich=s=>esc(s).replace(/&lt;b&gt;/g,'<b>').replace(/&lt;\/b&gt;/g,'</b>');
+const ini=n=>n.split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 
-      <h1><a href="index.html">Gustavo Goncalves</a></h1>
-      <h2>I'm a passionate <span><strong>software developer</strong></span> from Brazil</h2>
-
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a class="nav-link active" href="#header">Home</a></li>
-          <li><a class="nav-link" href="#about">Sobre</a></li>
-          <li><a class="nav-link" href="#resume">CV</a></li>
-          <li><a class="nav-link" href="#contact">Contato</a></li>
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav>
-
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/gogoncalves" class="linkedin"><i class="bi bi-linkedin"></i></a>
-        <a href="https://github.com/gogoncalves" class="github"><i class="bi bi-github"></i></a>
-      </div>
-
+function render(lang){
+  const d=DATA[lang], u=d.ui;
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-nav]').forEach(a=>{a.textContent = a.dataset.nav==='resume'? u.nav.resume+' ↗' : u.nav[a.dataset.nav];});
+  document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
+  const cv=CV[lang];
+  const stats=STAT.map((s,i)=>`<div class="stat"><b data-count="${s.n}" data-prefix="${s.p}" data-suffix="${s.s}">0</b><span>${esc(u.stats[i].label)}</span></div>`).join('');
+  const facts=u.about.facts.map(f=>`<div><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join('');
+  const jobs=u.exp.jobs.map(j=>`<div class="job reveal"><div class="top"><h3><span class="co">${esc(j.co)}</span> · ${esc(j.role)}</h3><span class="when">${esc(j.when)}</span></div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+  const work=u.work.p.map((p,i)=>`<div class="proj spot reveal"><span class="tag">${esc(p.tag)}</span><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><div class="metric">${PMET[i]}<span>${esc(p.sub)}</span></div><div class="chips">${PCHIP[i].map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>`).join('');
+  const skills=u.skills.groups.map((g,i)=>`<div class="skill spot reveal${i===SFEAT?' feat':''}"><h4><i></i>${esc(g)}</h4><div class="chips">${SCHIP[i].map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>`).join('');
+  const recs=d.recs.map(r=>{const nm=DATA.names[r.id]||'';return `<figure class="quote spot reveal"><blockquote>${esc(r.text)}</blockquote><figcaption><span class="av">${ini(nm)}</span><div><strong>${esc(nm)}</strong><span>${esc(r.role)}</span></div></figcaption></figure>`}).join('');
+  document.getElementById('app').innerHTML=`
+  <header class="hero" id="top"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap hero-grid">
+    <div>
+      <span class="kicker">${esc(u.hero.kicker)}</span>
+      <h1>${esc(u.hero.h1_a)} <span class="grad">${esc(u.hero.h1_b)}</span> ${esc(u.hero.h1_c)}</h1>
+      <p class="lead">${rich(u.hero.lead)}</p>
+      <div class="cta"><a class="btn btn-p" href="${cv}" target="_blank">${esc(u.hero.cta_cv)}</a>
+      <a class="btn btn-g" href="https://www.linkedin.com/in/gogoncalves/" target="_blank">LinkedIn</a>
+      <a class="btn btn-g" href="https://github.com/gogoncalves" target="_blank">GitHub</a>
+      <a class="btn btn-g" href="mailto:gusta.goncalves@hotmail.com">Email</a></div>
+      <div class="stats">${stats}</div>
     </div>
-  </header><!-- End Header -->
-
-  <!-- ======= About Section ======= -->
-  <section id="about" class="about">
-
-    <!-- ======= About Me ======= -->
-    <div class="about-me container">
-
-      <div class="section-title">
-        <h2>Sobre</h2>
-        <p>Leia mais sobre mim</p>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-4" data-aos="fade-right">
-          <img src="assets/img/me.png" class="img-fluid" alt="">
-        </div>
-        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-          <h3>Front-end &amp; Back-end Developer</h3>
-          <p class="fst-italic">
-            Extremamente viciado e apaixonado por inovação através da tecnologia! Com experiência distribuída na área de tecnologia e operações estratégicas, tenho trabalhado em grandes empresas de finanças e varejo, desenvolvendo soluções atômicas e escaláveis, sempre ajudando clientes e parceiros das Américas a resolver seus desafios de negócios usando muita criatividade, tecnologia e inovação.
-          </p>
-          <div class="row">
-            <div class="col-lg-6">
-              <ul>
-                <li><i class="bi bi-chevron-compact-right"></i> <strong>Aniversário:</strong> <span>29 de outubro de 2002</span></li>
-                <li><i class="bi bi-chevron-compact-right"></i> <strong>Celular:</strong> <span>+55 (11) 94998-0399</span></li>
-              </ul>
-            </div>
-            <div class="col-lg-6">
-              <ul>
-                <li><i class="bi bi-chevron-compact-right"></i> <strong>Idade:</strong> <span>21</span></li>
-                <li><i class="bi bi-chevron-compact-right"></i> <strong>Cidade:</strong> <span>São Paulo, Brazil</span></li>
-              </ul>
-            </div>
-          </div>
-          <p>
-            Com experiência em áreas como desenvolvimento Front-end Web/Android e Back-end, garantia de qualidade, infraestrutura, sistemas distribuídos, agendamento de jobs, wire transfer, integração de sistemas, mensageria e plataforma de eventos, esse ambiente heterogêneo me ajudou a seguir em frente e a me manter atualizado com as novas tecnologias e tendências, incluindo DevSecOps, Docker, K8s, IA, Serveless, IoT e Service Mesh.
-            <br><br>
-            Sou proativo, motivado pelo novo, pela resolução de problemas, pelo desenvolvimento de pessoas e pela construção de relacionamentos saudáveis. Tenho grande facilidade em aprender coisas novas e gosto de um ambiente dinâmico. Sou orientado para desafios e disposto a trabalhar por meio de objetivos, superando KPIs e definindo OKRs.</p>
-        </div>
-      </div>
-
-    </div><!-- End About Me -->
-
-    <!-- ======= Counts ======= -->
-    <!-- <div class="counts container">
-
-      <div class="row">
-
-        <div class="col-lg-3 col-md-6">
-          <div class="count-box">
-            <i class="bi bi-emoji-smile"></i>
-            <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
-            <p>Happy Clients</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-md-0">
-          <div class="count-box">
-            <i class="bi bi-journal-richtext"></i>
-            <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
-            <p>Projects</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-          <div class="count-box">
-            <i class="bi bi-headset"></i>
-            <span data-purecounter-start="0" data-purecounter-end="1463" data-purecounter-duration="1" class="purecounter"></span>
-            <p>Hours Of Support</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-          <div class="count-box">
-            <i class="bi bi-award"></i>
-            <span data-purecounter-start="0" data-purecounter-end="24" data-purecounter-duration="1" class="purecounter"></span>
-            <p>Awards</p>
-          </div>
-        </div>
-
-      </div>
-
-    </div> -->
-    <!-- End Counts -->
-
-    <!-- ======= Skills  ======= -->
-    <!-- <div class="skills container">
-
-      <div class="section-title">
-        <h2>Skills</h2>
-      </div>
-
-      <div class="row skills-content">
-
-        <div class="col-lg-6">
-
-          <div class="progress">
-            <span class="skill">HTML <i class="val">100%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">CSS <i class="val">90%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">JavaScript <i class="val">75%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="col-lg-6">
-
-          <div class="progress">
-            <span class="skill">PHP <i class="val">80%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">WordPress/CMS <i class="val">90%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Photoshop <i class="val">55%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div> -->
-    <!-- End Skills -->
-
-    <!-- ======= Interests ======= -->
-    <!-- <div class="interests container">
-
-      <div class="section-title">
-        <h2>Interests</h2>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-3 col-md-4">
-          <div class="icon-box">
-            <i class="ri-store-line" style="color: #ffbb2c;"></i>
-            <h3>Lorem Ipsum</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-bar-chart-box-line" style="color: #5578ff;"></i>
-            <h3>Dolor Sitema</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-calendar-todo-line" style="color: #e80368;"></i>
-            <h3>Sed perspiciatis</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
-          <div class="icon-box">
-            <i class="ri-paint-brush-line" style="color: #e361ff;"></i>
-            <h3>Magni Dolores</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-database-2-line" style="color: #47aeff;"></i>
-            <h3>Nemo Enim</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-gradienter-line" style="color: #ffa76e;"></i>
-            <h3>Eiusmod Tempor</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #11dbcf;"></i>
-            <h3>Midela Teren</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-price-tag-2-line" style="color: #4233ff;"></i>
-            <h3>Pira Neve</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-anchor-line" style="color: #b2904f;"></i>
-            <h3>Dirada Pack</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-disc-line" style="color: #b20969;"></i>
-            <h3>Moton Ideal</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-base-station-line" style="color: #ff5828;"></i>
-            <h3>Verdo Park</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-fingerprint-line" style="color: #29cc61;"></i>
-            <h3>Flavor Nivelanda</h3>
-          </div>
-        </div>
-      </div>
-
-    </div> -->
-    <!-- End Interests -->
-
-    <!-- ======= Testimonials ======= -->
-    <div class="testimonials container">
-
-      <div class="section-title">
-        <h2>Recomendações</h2>
-      </div>
-
-      <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-        <div class="swiper-wrapper">
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Guga é uma pessoa com espírito inquieto, questionador, proativo e muito persistente! Essas características aliadas as suas competências e conhecimento fazem dele um profissional exemplar! Eh gostoso demais ver como ele se responsabiliza, corre atrás e acima de tudo compartilha com time !! 
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/fernanda-minas-tomaz-8b2b431b4/">
-                <img src="assets/img/testimonials/fernanda-minaz.jpeg" class="testimonial-img" alt="">
-                <h3>Fernanda Tomaz</h3>
-                <h4>Product Manager</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Trabalho com o Gustavo há alguns meses e estou muito impressionado com sua capacidade profissional tão jovem. Ele é muito dedicado e um parceiro muito confiável para trabalhar!
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/vinicius-lira-62726b97/">
-                <img src="assets/img/testimonials/vinicius-lira.jpeg" class="testimonial-img" alt="">
-                <h3>Vinicius Lira</h3>
-                <h4>Senior Tech Engineer</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                O Gustavo é determinado e prestativo, busca sempre a melhor opção para o cliente, em pouco tempo de RD entendeu o propósito do Centro RD de encantar o cliente, ele sempre busca a melhoria dos processos praticados. Um excelente profissional com o qual tenho o prazer de ter na minha equipe.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/rafaeldomingos123/">
-                <img src="assets/img/testimonials/rafael-domingos.jpeg" class="testimonial-img" alt="">
-                <h3>Rafael Domingos</h3>
-                <h4>Gerente de Engenharia e Manutenção</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Gustavo é um daqueles talentos brilhantes que se destaca naturalmente na multidão. Como as águias, ele tem a visão de longo prazo e o instinto sempre alerta, para usar suas garras fortes para agarrar a oportunidade e voar alto com duas asas: know-how tecnológico e visão de negócios. Ah, sim, Gus voará mais alto.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/weiderdangelo/">
-                <img src="assets/img/testimonials/weider-dangelo.jpeg" class="testimonial-img" alt="">
-                <h3>Weider D’Angelo</h3>
-                <h4>SME IN BPM, ECM, CCM, and CX</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Gustavo é um excelente profissional. Sempre em busca de novos conhecimentos e muito esforçado com seus objetivos e com os da empresa.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/kau%C3%AA-oliveira-reys-lima/">
-                <img src="assets/img/testimonials/kaue-lima.jpeg" class="testimonial-img" alt="">
-                <h3>Kauê Lima</h3>
-                <h4>Especialista em Recrutamento e Seleção</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Lembro como agregou trabalhar com o Gustavo! O desenvolvimento das tarefas sempre eram feitas de forma analítica, rápida, esclarecedora. 
-                Pra mim,o maior diferencial no trabalho dele era o trabalho em equipe, sempre disposto a ajudar, de forma educada, ética e deixando o ambiente mais leve. 
-                Futuramente, o vejo como um líder muito bom.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/daniela-manetta-vasconcelos-537056a3/">
-                <img src="assets/img/testimonials/daniela-vasconcelos.jpeg" class="testimonial-img" alt="">
-                <h3>Daniela Vasconcelos</h3>
-                <h4>Cientista Ambiental</h4>
-              </a>
-            </div>
-          </div>
-
-          
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                O Gustavo é dedicado e um bom colega de trabalho. Trabalhamos lado a lado da RaiaDrogasil á 5 meses. O Gustavo sempre tratou as lojas nossas clientes internas com empatia e celeridade. Destaca-se pela sua capacidade de apoiar a equipe sempre que necessário, mantendo sempre o bom convívio com os demais colegas, colocando-se a disposição sempre que necessário para ajudar na evolução da equipe.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/isabela-cristina-cavalcanti-oliveira-388882136/">
-                <img src="assets/img/testimonials/isabela-oliveira.jpeg" class="testimonial-img" alt="">
-                <h3>Isabela Oliveira</h3>
-                <h4>Engenheira Civil</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Gustavo é daquelas pessoas que simplesmente faz acontecer. Foi um grande prazer orientar o Gustavo e posso afirmar que vencer é a única opção que ele tem no dia a dia. Ele demonstrou um grande potencial e tenho certeza que possui habilidades que farão com que Gustavo tenha uma carreira espetacular.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/jhonny-souza-2041b9148/">
-                <img src="assets/img/testimonials/jhonny-souza.jpeg" class="testimonial-img" alt="">
-                <h3>Jhonny Souza</h3>
-                <h4>Coordenador de Novos Negócios</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Gustavo possui experiência excepcional tanto em aspectos técnicos quanto de negócios de TI. Seu profundo conhecimento, solução proativa de problemas e capacidade de integrar perfeitamente as melhores práticas de TI às necessidades de negócios são realmente impressionantes. As fortes habilidades de comunicação, mentalidade estratégica e compromisso inabalável com a excelência de Gustavo fazem dele um ativo inestimável. Apoio Gustavo de todo o coração para quaisquer oportunidades futuras em negócios de TI e funções técnicas.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/nathalia-obi-b4ba22184/">
-                <img src="assets/img/testimonials/nathalia-obi.jpeg" class="testimonial-img" alt="">
-                <h3>Nathalia Obi</h3>
-                <h4>Analista de Projetos</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Profissional super dedicado e entende muito do assunto, superando qualquer desafio e trazendo inovação.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/camilla-tavares-bidarra-894b7237/">
-                <img src="assets/img/testimonials/camilla-bidarra.jpeg" class="testimonial-img" alt="">
-                <h3>Camilla Bidarra</h3>
-                <h4>Quality Assurance</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                O Guga é um profissional maravilhoso, pró-ativo e muito responsável! Além disso é uma pessoa maravilhosa, carinhosa e atenciosa com os outros! Trabalhei com ele no time de conta global no C6 Bank, e em pouco tempo de atuação, percebi o quanto ele é muito esforçado, dedicado e comunicativo. Tenho plena certeza que ele fará um trabalho perfeito em qualquer empresa que ele trabalhar!
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/jgsmiglioranza/">
-                <img src="assets/img/testimonials/jose-miglioranza.jpeg" class="testimonial-img" alt="">
-                <h3>José Miglioranza</h3>
-                <h4>Desenvolvedor Android</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Profissional muito dedicado, proativo e sempre tirando dúvidas e assuntos relevantes.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/kaiquebgomes/">
-                <img src="assets/img/testimonials/kaique-gomes.jpeg" class="testimonial-img" alt="">
-                <h3>Kaique Gomes</h3>
-                <h4>Back-end Developer</h4>
-              </a>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Gustavo, profissional dedicado e sempre aberto para novos aprendizados. 
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <a href="https://www.linkedin.com/in/kamila-rubia-souza-de-faria-045789a0/">
-                <img src="assets/img/testimonials/kamila-faria.jpeg" class="testimonial-img" alt="">
-                <h3>Kamila Faria</h3>
-                <h4>Coordenadora de Engenharia e Manutenção</h4>
-              </a>
-            </div>
-          </div>
-
-        </div>
-        <div class="swiper-pagination"></div>
-      </div>
-
-      <div class="owl-carousel testimonials-carousel">
-
-      </div>
-
-    </div><!-- End Testimonials  -->
-
-  </section><!-- End About Section -->
-
-  <!-- ======= Resume Section ======= -->
-  <section id="resume" class="resume">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>CV</h2>
-        <p>Explore minha trajetória</p>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-6">
-          <h3 class="resume-title">Sumário</h3>
-          <div class="resume-item pb-0">
-            <h4>Gustavo Goncalves</h4>
-            <p><em>Profissional apaixonado por inovação através da tecnologia. Proativo, orientado para desafios e focado em superar metas e objetivos.</em></p>
-            <p>
-            <ul>
-              <li>São Paulo, Brazil</li>
-              <li>+55 (11) 94998-0399</li>
-              <li>gusta.goncalves@hotmail.com</li>
-            </ul>
-            </p>
-          </div>
-
-          <h3 class="resume-title">Educação</h3>
-          <div class="resume-item">
-            <h4>Gerenciamento de Projetos</h4>
-            <h5>2023 - 2023</h5>
-            <p><em>International Business Management Institute (IBMI)</em></p>
-          </div>
-          <div class="resume-item">
-            <h4>Sistemas de Informação</h4>
-            <h5>2022 - 2025</h5>
-            <p><em>São Paulo Tech School</em></p>
-          </div>
-          <div class="resume-item">
-            <h4>Ensino Fundamental e Médio</h4>
-            <h5>2014 - 2020</h5>
-            <p><em>Colégio Adventista</em></p>
-          </div>
-
-          <h3 class="resume-title">Habilidades</h3>
-          <div class="resume-item">
-            <p><em>Experiência em assuntos como desenvolvimento WEB e Mobile, integração de middleware e mensageria, esse ambiente heterogêneo me ajudou a seguir em frente e me manter atualizado com as novas tecnologias e tendências, incluindo DevOps, Mobile, Docker, Serveless e IoT;</em></p>
-          </div>
-          <div class="resume-item">
-            <p><em>Conhecimento de bancos de dados relacionais e não relacionais (NoSQL);</em></p>
-          </div>
-          <div class="resume-item">
-            <p><em>Certificado pela <strong>AWS</strong> (Cloud Practitioner), 2x <strong>Oracle</strong> (Foundations Associate), 4X <strong>Cisco</strong> (Essentials), 2x <strong>Databricks</strong> (Fundamentals), 2x <strong>Automation Anywhere</strong> (Essentials RPA Professional) e 16x <strong>LinkedIn</strong> (Badges).</em></p>
-          </div>
-        </div>
-        <div class="col-lg-6">
-          <h3 class="resume-title">Experiência Profissional</h3>
-          <div class="resume-item">
-            <h4>Software Engineer</h4>
-            <h5><strong>Itaú Unibanco</strong> | 2024 - Presente</h5>
-            <p><em>São Paulo, Brazil </em></p>
-          </div>
-
-          <div class="resume-item">
-            <h4>Full-Stack Software Engineer | Global Account & Wire Transfer</h4>
-            <h5><strong>C6 Bank</strong> | 2023 - 2024</h5>
-            <p><em>São Paulo, Brazil</em></p>
-            <p>
-            <ul>
-              <li>Back-end: Desenvolvimento de jobs em Python para Rundeck, dispatchers em Golang e microsserviços em Kotlin com Javalin e Fuel para processamento síncrono e/ou assíncrono, utilizando arquitetura hexagonal com TDD e DDD, Saga Pattern para garantir consistência de dados em transações distribuídas, Quartz para agendamento de Jobs, SQS para manipulação de filas, Jasper para geração de relatórios, Harness para deploy em ambientes, Apigee como gateway de API, realizando integrações com Simply e Salesforce, Koin para ingestão e Gradle para gerenciamento de dependências; Tecnologias de dados como MongoDB, Redis, S3, Hikari com PostgreSQL, Exposed e Flyway, gerando insights com CloudWatch, Splunk e Grafana. Realização de testes unitários, integrados e de componentes, utilizando o BrowserStack para homologação.</li>
-              <li>Front-end: React framework com CRA para desenvolvimento Web, Jest e Storybook para testes unitários e de componentes, Formik para gerenciamento de formulários, Lerna para gerenciamento de monorepos, Babel como compilador, ESLint para qualidade e Prettier para formatação de código.</li>
-              <li>Atuação na vertical de engenharia de produtos Core Business Products, focado no produto C6 Conta Global e Wire Transfer PF e PJ.</li>
-            </ul>
-            </p>
-          </div>
-
-          <div class="resume-item">
-            <h4>Pessoa de Inteligência e Operações (SAP)</h4>
-            <h5><strong>RD Saúde</strong> | 2020 - 2022</h5>
-            <p><em>São Paulo, Brazil</em></p>
-            <p>
-            <ul>
-              <li>Responsável por ser a inteligência e o financeiro das operações de gestão de infraestrutura e sustentabilidade em 26 estados + distrito federal no Brasil, operando cerca de 2.500 filiais, com atuação comercial, financeira, administrativa e operacional no setor de apoio as operações farmacêuticas. Mantendo uma relação direta com prestadores de serviço de coleta, em representação das farmácias, fornecendo todo suporte operacional as mesmas via e-mail, Workplace ou ServiceNow;</li>
-              <li>Utilizando SAP MM para realizar todo o processo de criação e processamento de pedidos, juntamente com o Onbase para realizar um processamento em conjunto de notas fiscais e o módulo QAS para implementação da ferramenta RE, automatizando pagamentos de contratos de locação de Displays (Coletores do Programa Descarte Consciente);</li>
-              <li>Análise de riscos, gestão da qualidade, criação de relatórios, melhoria de processos, criação de projetos e responsável por envio de Dashboard referente ao real orçado anual e projeção de coleta mês a mês de todas as filiais.</li>
-            </ul>
-            </p>
-          </div>
-
-          <div class="resume-item">
-            <h4>Analista Financeiro</h4>
-            <h5><strong>Isocred</strong> | 2020 - 2020</h5>
-            <p><em>Osasco, Brazil</em></p>
-            <p>
-            <ul>
-              <li>Ampla experiência em análise de crédito pessoal e consignado, com expertise no segmento do INSS;</li>
-              <li>Proatividade e habilidade em acompanhar e gerenciar todo o ciclo das propostas bancárias, garantindo a plena efetivação dos contratos de portabilidade, refinanciamento e novas contratações;</li>
-              <li>Destacada capacidade de organização na elaboração de planilhas, propostas, análises e relatórios, contribuindo para a eficiência e precisão das operações.</li>
-            </ul>
-            </p>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section><!-- End Resume Section -->
-
-  <!-- ======= Services Section ======= -->
-  <!-- <section id="services" class="services">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Services</h2>
-        <p>My Services</p>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bxl-dribbble"></i></div>
-            <h4><a href="">Lorem Ipsum</a></h4>
-            <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bx-file"></i></div>
-            <h4><a href="">Sed ut perspiciatis</a></h4>
-            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bx-tachometer"></i></div>
-            <h4><a href="">Magni Dolores</a></h4>
-            <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bx-world"></i></div>
-            <h4><a href="">Nemo Enim</a></h4>
-            <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bx-slideshow"></i></div>
-            <h4><a href="">Dele cardo</a></h4>
-            <p>Quis consequatur saepe eligendi voluptatem consequatur dolor consequuntur</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="bx bx-arch"></i></div>
-            <h4><a href="">Divera don</a></h4>
-            <p>Modi nostrum vel laborum. Porro fugit error sit minus sapiente sit aspernatur</p>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section> -->
-  <!-- End Services Section -->
-
-  <!-- ======= Portfolio Section ======= -->
-  <!-- <section id="portfolio" class="portfolio">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Portfolio</h2>
-        <p>My Works</p>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-12 d-flex justify-content-center">
-          <ul id="portfolio-flters">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-app">App</li>
-            <li data-filter=".filter-card">Card</li>
-            <li data-filter=".filter-web">Web</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="row portfolio-container">
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>App 1</h4>
-              <p>App</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 1"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>Web 3</h4>
-              <p>Web</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>App 2</h4>
-              <p>App</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>Card 2</h4>
-              <p>Card</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>Web 2</h4>
-              <p>Web</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>App 3</h4>
-              <p>App</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>Card 1</h4>
-              <p>Card</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>Card 3</h4>
-              <p>Card</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-          <div class="portfolio-wrap">
-            <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>Web 3</h4>
-              <p>Web</p>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" data-gallery="portfolioDetailsGallery" data-glightbox="type: external" class="portfolio-details-lightbox" title="Portfolio Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section> -->
-  <!-- End Portfolio Section -->
-
-  <!-- ======= Contact Section ======= -->
-  <section id="contact" class="contact">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Contato</h2>
-      </div>
-
-      <div class="row mt-2">
-
-        <div class="col-md-6 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-map"></i>
-            <h3>São Paulo</h3>
-            <p>Brazil</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 mt-md-0 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-share-alt"></i>
-            <h3>Redes Sociais</h3>
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/gogoncalves" class="linkedin"><i class="bi bi-linkedin"></i></a>
-              <a href="https://github.com/gogoncalves" class="linkedin"><i class="bi bi-github"></i></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-envelope"></i>
-            <h3>E-mail</h3>
-            <p>gusta.goncalves@hotmail.com</p>
-          </div>
-        </div>
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-phone-call"></i>
-            <h3>Celular</h3>
-            <p>+55 (11) 94998-0399</p>
-          </div>
-        </div>
-      </div>
-
-      <form action="mailto:gusta.goncalves@hotmail.com" method="post" role="form" enctype="text/plain" class="php-email-form mt-4">
-        <div class="row">
-          <div class="col-md-12 form-group">
-            <input type="text" name="Nome" class="form-control" id="name" placeholder="Nome" required>
-          </div>
-        </div>
-        <div class="form-group mt-3">
-          <textarea class="form-control" name="Mensagem" rows="5" placeholder="Mensagem" required></textarea>
-        </div>
-        <br>
-        <div class="text-center"><button type="submit">Enviar Mensagem</button></div>
-      </form>
-
-    </div>
-  </section><!-- End Contact Section -->
-
-  <div class="credits">Desenvolvido por <a href="">Gustavo Goncalves</a></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+    <div class="portrait reveal"><img src="assets/img/portrait.jpg" alt="Gustavo Gonçalves"></div>
+  </div></header>
+  <section id="about"><div class="wrap"><div class="sec-h">${esc(u.about.h)}</div><div class="about-grid">
+    <div class="about reveal"><p>${rich(u.about.p1)}</p><p>${rich(u.about.p2)}</p></div>
+    <div class="facts spot reveal">${facts}</div></div></div></section>
+  <section id="experience"><div class="wrap"><div class="sec-h">${esc(u.exp.h)}</div><div class="xp">${jobs}</div></div></section>
+  <section id="work"><div class="wrap"><div class="sec-h">${esc(u.work.h)}</div><div class="work-grid">${work}</div></div></section>
+  <section id="skills"><div class="wrap"><div class="sec-h">${esc(u.skills.h)}</div><div class="skills">${skills}</div></div></section>
+  <section id="testimonials"><div class="wrap"><div class="sec-h">${esc(u.rec.h)}</div><div class="quotes">${recs}</div></div></section>
+  <section class="contact" id="contact"><div class="wrap"><span class="kicker">${esc(u.contact.kicker)}</span>
+    <h2>${esc(u.contact.h_a)} <span class="grad">${esc(u.contact.h_b)}</span>.</h2><p>${esc(u.contact.p)}</p>
+    <div class="cta" style="justify-content:center"><a class="btn btn-p" href="mailto:gusta.goncalves@hotmail.com">gusta.goncalves@hotmail.com</a>
+    <a class="btn btn-g" href="https://www.linkedin.com/in/gogoncalves/" target="_blank">LinkedIn</a>
+    <a class="btn btn-g" href="assets/cv-gustavo-goncalves-en.pdf" target="_blank">CV (EN)</a>
+    <a class="btn btn-g" href="assets/cv-gustavo-goncalves-pt.pdf" target="_blank">CV (PT)</a></div></div></section>
+  <footer><div class="wrap">© 2026 Gustavo Oliveira Gonçalves · ${esc(u.footer)} · <a href="https://github.com/gogoncalves" target="_blank">github.com/gogoncalves</a></div></footer>`;
+  wire();
+}
+function wire(){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  document.querySelectorAll('.spot').forEach(c=>c.onmousemove=e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+  const cs=new WeakSet();
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!cs.has(e.target)){cs.add(e.target);const el=e.target,t=+el.dataset.count,p=el.dataset.prefix||'',s=el.dataset.suffix||'';let n=0,st=t/40;const tk=()=>{n+=st;if(n>=t)el.textContent=p+t+s;else{el.textContent=p+Math.floor(n)+s;requestAnimationFrame(tk)}};tk()}}),{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+}
+let lang=localStorage.getItem('lang')||({pt:'pt',es:'es'})[(navigator.language||'en').slice(0,2)]||'en';
+render(lang);
+document.querySelectorAll('#lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;localStorage.setItem('lang',lang);render(lang);scrollTo({top:0});});
+const nav=document.getElementById('nav'),prog=document.getElementById('prog');
+addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>20);const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+</script>
 </body>
-
 </html>
