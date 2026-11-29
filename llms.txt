@@ -1,0 +1,36 @@
+# Laboratório de IA · Gustavo Gonçalves
+
+> Mundo 3D para aprender IA do zero ao avançado, com experimentos que rodam no navegador usando modelos abertos. Em português, inglês e espanhol.
+
+## Idiomas
+
+- [Português](https://gogoncalves.github.io/)
+- [English](https://gogoncalves.github.io/en/)
+- [Español](https://gogoncalves.github.io/es/)
+
+## Trilha de IA
+
+- [O que é um modelo](https://gogoncalves.github.io/#o-que-e-um-modelo): Uma máquina de continuar texto
+- [Como a IA lê](https://gogoncalves.github.io/#como-a-ia-le): O modelo não lê palavras. Lê pedaços
+- [A conta por trás](https://gogoncalves.github.io/#dobrar-o-problema): Quando os dados dobram, o trabalho fica quantas vezes maior?
+- [Atenção](https://gogoncalves.github.io/#atencao): Como o modelo decide em que parte do texto olhar
+- [Como um modelo aprende](https://gogoncalves.github.io/#treino): Errar, medir o erro e ajustar, bilhões de vezes
+- [Temperatura](https://gogoncalves.github.io/#temperatura): Por que a mesma pergunta dá respostas diferentes
+- [Por trás do chat](https://gogoncalves.github.io/#prompt-e-contexto): A conversa inteira é um texto só, e o modelo só continua
+- [Alucinação](https://gogoncalves.github.io/#alucinacao): Por que o modelo inventa com tanta segurança
+- [Engenharia de contexto](https://gogoncalves.github.io/#engenharia-de-contexto): Escolher o que entra na janela, e em que ordem
+- [Significado vira número](https://gogoncalves.github.io/#significado-vira-numero): Como frases parecidas ficam perto umas das outras
+- [RAG](https://gogoncalves.github.io/#rag): Buscar o documento certo antes de responder
+- [Pergunta ou inventa?](https://gogoncalves.github.io/#argumento-inventado): Na hora de chamar uma ferramenta, o modelo pergunta ou inventa?
+- [MCP](https://gogoncalves.github.io/#mcp): Uma tomada padrão para ligar ferramentas ao modelo
+- [Agentes](https://gogoncalves.github.io/#agentes): Um ciclo de pensar e usar ferramenta, até a hora de parar
+- [Guardrails](https://gogoncalves.github.io/#guardrails): As cercas em volta do modelo e das ferramentas
+- [Como saber se ficou bom](https://gogoncalves.github.io/#avaliacao): Avaliação: o teste que roda a cada mudança
+- [Observabilidade e custo](https://gogoncalves.github.io/#custo-e-latencia): Enxergar cada passo: o que entrou, quanto demorou, quanto custou
+- [Modelos abertos](https://gogoncalves.github.io/#modelos-abertos): O que dá para rodar na sua própria máquina
+- [Fronteira](https://gogoncalves.github.io/#posts): O que está saindo agora, nos meus posts
+
+## Dados
+
+- [Medição mais recente](https://gogoncalves.github.io/data/tool-args/latest.json): resposta crua e veredito de cada modelo aberto em cada pedido.
+- [Histórico](https://gogoncalves.github.io/data/tool-args/history.json): taxa de acerto e de invenção por medição.
