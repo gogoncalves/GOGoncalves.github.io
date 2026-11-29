@@ -1,0 +1,1 @@
+import"./checks.DrGdb24f.js";for(let e of document.querySelectorAll(`[data-lang]`))e.addEventListener(`click`,()=>{try{localStorage.setItem(`laboratorio:idioma`,e.dataset.lang??``)}catch{return}});
