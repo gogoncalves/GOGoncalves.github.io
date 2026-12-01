@@ -1,13 +1,36 @@
-<!DOCTYPE html><html lang="pt-BR" data-astro-cid-ibpinaeu><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
-      (() => {
-        let saved = null;
-        try {
-          saved = localStorage.getItem("laboratorio:tema");
-        } catch (error) {
-          saved = null;
-        }
-        const light = saved ? saved === "light" : window.matchMedia("(prefers-color-scheme: light)").matches;
-        document.documentElement.dataset.theme = light ? "light" : "dark";
-      })();
-    </script><title>Página não encontrada · Page not found · Página no encontrada</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/_astro/global.BLcD5-KU.css"><style>.missing[data-astro-cid-ibpinaeu]{min-height:100svh;padding:4rem var(--gutter);text-align:center;align-content:center;justify-items:center;gap:2.5rem;display:grid}.missing[data-astro-cid-ibpinaeu] section[data-astro-cid-ibpinaeu]{justify-items:center;gap:.9rem;display:grid}.missing[data-astro-cid-ibpinaeu] h1[data-astro-cid-ibpinaeu]{font-size:clamp(1.6rem,5vw,2.4rem)}
-</style></head><body data-astro-cid-ibpinaeu><main class="missing" data-astro-cid-ibpinaeu><img src="/favicon.svg" alt="" width="48" height="48" data-astro-cid-ibpinaeu><section lang="pt-BR" data-astro-cid-ibpinaeu><h1 data-astro-cid-ibpinaeu>Página não encontrada</h1><p class="note" data-astro-cid-ibpinaeu>Este endereço não existe ou mudou de lugar.</p><a class="button" href="/" data-astro-cid-ibpinaeu>Ir para o início em português</a></section><section lang="en" data-astro-cid-ibpinaeu><h1 data-astro-cid-ibpinaeu>Page not found</h1><p class="note" data-astro-cid-ibpinaeu>This address does not exist or has moved.</p><a class="button" href="/en/" data-astro-cid-ibpinaeu>Go to the English home page</a></section><section lang="es" data-astro-cid-ibpinaeu><h1 data-astro-cid-ibpinaeu>Página no encontrada</h1><p class="note" data-astro-cid-ibpinaeu>Esta dirección no existe o cambió de lugar.</p><a class="button" href="/es/" data-astro-cid-ibpinaeu>Ir al inicio en español</a></section></main></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Página movida · Gustavo Gonçalves</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7fb;--ink:#10162f;--soft:#4a5578;--link:#0b57d0}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1226;--ink:#f1f4ff;--soft:#aab4d6;--link:#8ab4ff}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:var(--bg);color:var(--ink);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:34rem}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 .75rem}
+p{margin:0 0 1rem;color:var(--soft)}
+a{color:var(--link);font-weight:600}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+ul{padding-left:1.2rem;margin:0}
+</style>
+</head>
+<body>
+<main>
+<h1>Esta página mudou de endereço</h1>
+<p>O mundo 3D para aprender inteligência artificial agora se chama <span lang="en">Walk Through AI</span> e fica em outro site.</p>
+<p lang="en">The 3D world for learning AI is now called Walk Through AI and lives on another site.</p>
+<p lang="es">El mundo 3D para aprender inteligencia artificial ahora se llama <span lang="en">Walk Through AI</span> y está en otro sitio.</p>
+<ul>
+<li><a id="moved" href="https://walkthroughai.pages.dev/">walkthroughai.pages.dev</a></li>
+<li><a href="/">Gustavo Gonçalves: currículo e portfólio</a></li>
+</ul>
+</main>
+<script>
+(function(){var p=location.pathname;if(/^\/(aulas|en|es)(\/|$)/.test(p)){var u="https://walkthroughai.pages.dev"+p+location.hash;document.getElementById("moved").href=u;location.replace(u)}})();
+</script>
+</body>
+</html>
